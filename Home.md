@@ -45,12 +45,13 @@ option1 : des loots d'ingrédients se font sur les monstres tués
 ## Interface de jeu
 
 Le jeu contient :
--- une carte des donjons : le joueur peut aller sur n'importe quel donjon quand il le souhaite (dans la limite de ses droits)
--- un labo d'artisanant
--- une fiche perso : équipement, caractéristiques, sorts
--- un coffre contenant : plans, ingrédients, objets
--- une interface de scan de code barre
--- option 2 : map géolocalisée donnant lieu à des spots pour miner des ingrédients
+
+* une carte des donjons : le joueur peut aller sur n'importe quel donjon quand il le souhaite (dans la limite de ses droits)
+* un labo d'artisanant
+* une fiche perso : équipement, caractéristiques, sorts
+* un coffre contenant : plans, ingrédients, objets
+* une interface de scan de code barre
+* option 2 : map géolocalisée donnant lieu à des spots pour miner des ingrédients
 
 ## Crafting
 

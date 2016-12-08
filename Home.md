@@ -55,6 +55,30 @@ Le jeu contient :
 
 ## Crafting
 
+L'atelier de crafting permet de produire:
+
+* armes
+* armures
+* bijoux
+* potions
+
+Les objets sont classés en basique, avancé, magique, épique.
+
+** basique **
+L'objet contient une caractéristique de base
+
+**avancé**
+
+L'objet contient une caractéristique supplémentaire
+
+**avancmagique**
+
+L'objet contient deux caractéristiques supplémentaires
+
+**avancepique**
+
+L'objet contient trois caractéristiques supplémentaires
+
 
 
 

@@ -53,34 +53,104 @@ Le jeu contient :
 * une interface de scan de code barre
 * option 2 : map géolocalisée donnant lieu à des spots pour miner des ingrédients
 
-## Crafting
+# Demarrage
 
-L'atelier de crafting permet de produire:
+Le joueur commence avec un personnage niveau 0.
+Le joueur peut choisir la classe de personnage qu'il souhaite jouer. (Version 1 : guerrier).
+Selon sa classe, le joueur commence avec un preset (inventaire/caractéristiques) dependant de sa classe.
 
+## Personnage
+
+Le personnage possède quatre caractéristiques principales:
+* Force
+* Intelligence
+* Dextérité
+* Intelligence
+
+Le personnage possède 11 slots équipables
+* tête
+* tronc
+* mains
+* pieds
+* jambes
+* oreilles
+* coup
+* bague main droite
+* bague main gauche
+* arme main droite
+* arme main gauche
+
+# Scanner un code barre
+
+Lors d'un scan d'un code barre, il y a 2 possibilités:
+* soit le code n'est pas connu, dans ce cas, un item lui est attribué de manière aléatoire
+* soit le code a déjà été scanné par quelqu'un, dans ce cas, le même item est donné au joueur
+
+## Récompenses de scan
+
+Un code barre peut adresser 4 niveaux de rareté:
+- courant
+- peu courant
+- rare
+- legendaire
+
+Les objets pouvant être adressés sont:
 * armes
 * armures
 * bijoux
 * potions
+* compagnon animal
+* compagnon humain
+* plan de fabrication
+* ingrédients
+* competences/sorts
 
-Les objets sont classés en basique, avancé, magique, épique.
+## Plans
 
-**basique**
+Le joueur peut récuperer soit un objet avec des caractéristiques aléatoires, soit un plan.
+Un plan est soumis également au niveau de rareté.
 
-L'objet contient une caractéristique de base
+### Plan d'arme/armure/bijou
 
-**avancé**
+Une arme peut contenir jusqu'à 4 emplacements de caractéristiques, dont la caractéristique principale qui concerne les dégats.
+La rareté du plan d'arme décide donc du nombre d'emplacement de l'arme, voire de sa caractéristique principale.
 
-L'objet contient une caractéristique supplémentaire
+### Plan d'emplacement d'arme/armure/bijou
 
-**magique**
+Le joueur peut également récupérer un plan d'emplacement. Le joueur peut alors forcer pour un emplacement donné une caractéristique particulière.
+Le plan d'emplacement est soumis également à un niveau de rareté.
 
-L'objet contient deux caractéristiques supplémentaires
+### Plan de Potion
 
-**epique**
+La niveau de rareté impacte de plusieurs manières:
+* type de potion (certaines potions très spécifiques pour des emplois spécifiques sont plus rares à trouver)
+* Caractéristique principale (+ X points de vie pour une potion de vie par exemple)
+* Possibilité d'avoir une caractéristique secondaire
 
-L'objet contient trois caractéristiques supplémentaires
+## Compagnons
 
+Il existe deux types de compagnon
+* animal
+* humain
 
+### Animal
+
+Le niveau de rareté impacte le type d'animal qu'il est possible de récupérer (ex: un rat en commun, un dragon en légendaire).
+L'animal n'est pas contrôlable. Il agit selon ses propres caractéristiques.
+Il monte de niveau comme le joueur. Il possède ses caractéristiques propres, voire des compétences propres.
+
+option: on peut imaginer 2 modes pour un pet : aggressif et passif.
+
+### Humain
+
+Le niveau de rareté impactera la classe de personnage ou son niveau de départ.
+Le compagnon humain est contrôlé comme le personnage principal.
+Il possède ses propres slots d'équipements, ses propres caractéristiques, ses propres compétences/sorts.
+Il est en tout point comparable au personnage.
+
+Mort d'un compagnon
+
+A préciser
 
 
 

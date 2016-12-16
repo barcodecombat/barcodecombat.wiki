@@ -53,7 +53,7 @@ Le jeu contient :
 * une interface de scan de code barre
 * option 2 : map géolocalisée donnant lieu à des spots pour miner des ingrédients
 
-# Demarrage
+# Demmarrage
 
 Le joueur commence avec un personnage niveau 0.
 Le joueur peut choisir la classe de personnage qu'il souhaite jouer. (Version 1 : guerrier).
@@ -85,6 +85,14 @@ Le personnage possède 11 slots équipables
 Lors d'un scan d'un code barre, il y a 2 possibilités:
 * soit le code n'est pas connu, dans ce cas, un item lui est attribué de manière aléatoire
 * soit le code a déjà été scanné par quelqu'un, dans ce cas, le même item est donné au joueur
+
+Une fois un scan effectué, on enregistre en base l'association code / item.
+Un item associé ne sera plus ensuite considéré dans le tirage aléatoire.
+
+Malgré tout, on ne rend pas complétement unique cette association.
+Un item pourra être associé à X code barres.
+La multiplicité des codes barre, et le nombre limité d'items accessibles, font qu'une fois associé,un item pourrait devenir très dur à récupérer.
+Pour chaque code de barre non connu, on émettra la possibilité (20%?) de l'attribuer à un item déjà connu.
 
 ## Récompenses de scan
 
@@ -151,6 +159,51 @@ Il est en tout point comparable au personnage.
 Mort d'un compagnon
 
 A préciser
+
+## Crafting
+
+Le joueur doit posséder un plan en premier lieu.
+Il choisit alors le type d'objet qu'il souhaite crafter potion ou equipement.
+
+L'interface propose au joueur de sélectionner un plan.
+Selon le plan, l'interface proposera de 0 à 4 slots supplémentaires, pour apporter des plans d'emplacement complémentaires.
+
+L'interface présentera en bas, la liste des ingrédients nécessaires en prenant en compte, le plan principal et la somme des plans d'emplacements supplémentaires.
+A ce moment, le jeu vérifiera dans l'inventaire du joueur s'il a tout ou partie de chaque ingrédient nécessaire pour crafter l'objet.
+L'interface montrera le nombre d'ingrédient possédés versus le nombre d'ingrédients nécessaires.
+
+Le bouton forger ne sera accessible que si toutes les conditions sont requises.
+
+
+### Ingrédients
+
+Les ingrédients ne sont pas soumis à un niveau de rareté. La rareté des plans est un élément suffisant.
+Par contre, selon l'item, le nombre d'ingrédients requis sera plus ou moins important.
+
+**Ingrédients d'équipement**
+
+* Metal
+* Fleur de glace
+* Fleur de feu
+* Rubis
+* Saphir
+* Emeraude
+
+
+**Ingrédients pour les potions**
+
+* Fleur rouge
+* Fleur bleue
+
+
+### Sorts/Competences
+
+Les sorts s'acquièrent aussi par acquisition de scan.
+Les sorts sont également soumis à des niveaux de rareté.
+En rescannant un même sort, le joueur peut augmenter le niveau d'un sort.
+Un sort ne peut pas dépasser le niveau d'un joueur.
+
+Un joueur peut équiper jusque 4 sorts.
 
 
 

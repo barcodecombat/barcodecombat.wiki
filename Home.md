@@ -109,7 +109,7 @@ Un code barre peut adresser 4 niveaux de rareté:
 
 Le joueur peut scanner à part égale soit un plan soit un objet.
 
-# Cas 1 : le scan d'objet
+## Cas 1 : le scan d'objet
 
 Les objets pouvant être adressés sont:
 * une arme : 25%
@@ -126,27 +126,27 @@ Uncommon : 30%
 Rare : 15%
 Epic : 5%
 
-## Arme/armure/bijoux
+### Arme/armure/bijoux
 
 Commun : 1 socket
 Uncommun : 2 sockets
 Rare : 3 sockets
 Epic : 4 sockets
 
-## Stack d'ingrédients
+### Stack d'ingrédients
 
 Commun : 50 ingrédients communs
 Uncommun : 30 ingrédients uncommun
 Rare : 20 ingrédients rares
 Epic : 10 ingrédients épublic
 
-## Compagnons
+### Compagnons
 
 Il existe deux types de compagnon
 * animal
 * humain
 
-### Animal
+#### Animal
 
 Le niveau de rareté impacte le type d'animal qu'il est possible de récupérer (ex: un rat en commun, un dragon en légendaire).
 L'animal n'est pas contrôlable. Il agit selon ses propres caractéristiques.
@@ -154,29 +154,29 @@ Il monte de niveau comme le joueur. Il possède ses caractéristiques propres, v
 
 option: on peut imaginer 2 modes pour un pet : aggressif et passif.
 
-### Humain
+#### Humain
 
 Le niveau de rareté impactera la classe de personnage ou son niveau de départ.
 Le compagnon humain est contrôlé comme le personnage principal.
 Il possède ses propres slots d'équipements, ses propres caractéristiques, ses propres compétences/sorts.
 Il est en tout point comparable au personnage.
 
-###Mort d'un compagnon
+#### Mort d'un compagnon
 
 A préciser
 
-## Sort:
+### Sort:
 
 Les sorts sont catégorisés en rareté également (sort mineur, sort majeur, ....)
 
-## Potion
+### Potion
 
 Common : potion de soin / mana
 Uncommon : Common + 1 socket
 Rare : autres types de potion
 Epic : rare + socket
 
-# Cas 2 : le scan de plan
+## Cas 2 : le scan de plan
 
 Le joueur pourra récupérer un certain nombre d'éléments identiques aux items
 * plan d'arme 20%
@@ -191,7 +191,7 @@ Le joueur pourra récupérer un certain nombre d'éléments identiques aux items
 
 
 
-## Crafting
+# Crafting
 
 Le joueur doit posséder un plan en premier lieu.
 Il choisit alors le type d'objet qu'il souhaite crafter potion ou equipement.
@@ -227,7 +227,7 @@ Par contre, selon l'item, le nombre d'ingrédients requis sera plus ou moins imp
 * Fleur bleue
 
 
-### Sorts/Competences
+# Sorts/Competences
 
 Les sorts s'acquièrent aussi par acquisition de scan.
 Les sorts sont également soumis à des niveaux de rareté.

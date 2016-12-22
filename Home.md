@@ -53,7 +53,7 @@ Le jeu contient :
 * une interface de scan de code barre
 * option 2 : map géolocalisée donnant lieu à des spots pour miner des ingrédients
 
-# Demmarrage
+# Demarrage
 
 Le joueur commence avec un personnage niveau 0.
 Le joueur peut choisir la classe de personnage qu'il souhaite jouer. (Version 1 : guerrier).
@@ -94,6 +94,11 @@ Un item pourra être associé à X code barres.
 La multiplicité des codes barre, et le nombre limité d'items accessibles, font qu'une fois associé,un item pourrait devenir très dur à récupérer.
 Pour chaque code de barre non connu, on émettra la possibilité (20%?) de l'attribuer à un item déjà connu.
 
+Lors du scan d'un code, le joueur affecte un nom pour pouvoir le retrouver dans sa bibliothèque.
+Lors d'un scan d'un code, on enregistre dans une table si le joueur a déjà scanné ce code ou non.
+Lors d'un scan, on vérifie si le joueur a déjà scanné ce code ou non, et on lui demande confirmation pour continuer (soit c'est une erreur, le joueur annule son action, soit c'est une volonté, pour récupérer des ingrédients par exemple).
+
+
 ## Récompenses de scan
 
 Un code barre peut adresser 4 niveaux de rareté:
@@ -102,38 +107,38 @@ Un code barre peut adresser 4 niveaux de rareté:
 - rare
 - legendaire
 
+Le joueur peut scanner à part égale soit un plan soit un objet.
+
+# Cas 1 : le scan d'objet
+
 Les objets pouvant être adressés sont:
-* armes
-* armures
-* bijoux
-* potions
-* compagnon animal
-* compagnon humain
-* plan de fabrication
-* ingrédients
-* competences/sorts
+* une arme : 25%
+* une armure : 25%
+* un bijou : 15%
+* une potion : 13%
+* un stack d'ingrédient : 5%
+* un compagnon : 2%
+* un sort/skill : 15%
 
-## Plans
+Pour chaque item, un niveau de rareté est ensuite établi.
+Common : 50%
+Uncommon : 30%
+Rare : 15%
+Epic : 5%
 
-Le joueur peut récuperer soit un objet avec des caractéristiques aléatoires, soit un plan.
-Un plan est soumis également au niveau de rareté.
+## Arme/armure/bijoux
 
-### Plan d'arme/armure/bijou
+Commun : 1 socket
+Uncommun : 2 sockets
+Rare : 3 sockets
+Epic : 4 sockets
 
-Une arme peut contenir jusqu'à 4 emplacements de caractéristiques, dont la caractéristique principale qui concerne les dégats.
-La rareté du plan d'arme décide donc du nombre d'emplacement de l'arme, voire de sa caractéristique principale.
+## Stack d'ingrédients
 
-### Plan d'emplacement d'arme/armure/bijou
-
-Le joueur peut également récupérer un plan d'emplacement. Le joueur peut alors forcer pour un emplacement donné une caractéristique particulière.
-Le plan d'emplacement est soumis également à un niveau de rareté.
-
-### Plan de Potion
-
-La niveau de rareté impacte de plusieurs manières:
-* type de potion (certaines potions très spécifiques pour des emplois spécifiques sont plus rares à trouver)
-* Caractéristique principale (+ X points de vie pour une potion de vie par exemple)
-* Possibilité d'avoir une caractéristique secondaire
+Commun : 50 ingrédients communs
+Uncommun : 30 ingrédients uncommun
+Rare : 20 ingrédients rares
+Epic : 10 ingrédients épublic
 
 ## Compagnons
 
@@ -156,9 +161,35 @@ Le compagnon humain est contrôlé comme le personnage principal.
 Il possède ses propres slots d'équipements, ses propres caractéristiques, ses propres compétences/sorts.
 Il est en tout point comparable au personnage.
 
-Mort d'un compagnon
+###Mort d'un compagnon
 
 A préciser
+
+## Sort:
+
+Les sorts sont catégorisés en rareté également (sort mineur, sort majeur, ....)
+
+## Potion
+
+Common : potion de soin / mana
+Uncommon : Common + 1 socket
+Rare : autres types de potion
+Epic : rare + socket
+
+# Cas 2 : le scan de plan
+
+Le joueur pourra récupérer un certain nombre d'éléments identiques aux items
+* plan d'arme 20%
+* plan d'armure 20%
+* plan de bijou 10%
+* plan de potion 5%
+* plan de socket d'arme 15%
+* plan de socket d'armure 15%
+* plan de socket de bijou 10%
+* plan de socket de potion 5%
+
+
+
 
 ## Crafting
 

@@ -65,7 +65,7 @@ Le personnage possède quatre caractéristiques principales:
 * Force
 * Intelligence
 * Dextérité
-* Intelligence
+* Vitalité
 
 Le personnage possède 11 slots équipables
 * tête
@@ -82,6 +82,8 @@ Le personnage possède 11 slots équipables
 
 # Scanner un code barre
 
+## Généralités
+
 Lors d'un scan d'un code barre, il y a 2 possibilités:
 * soit le code n'est pas connu, dans ce cas, un item lui est attribué de manière aléatoire
 * soit le code a déjà été scanné par quelqu'un, dans ce cas, le même item est donné au joueur
@@ -97,6 +99,16 @@ Pour chaque code de barre non connu, on émettra la possibilité (20%?) de l'att
 Lors du scan d'un code, le joueur affecte un nom pour pouvoir le retrouver dans sa bibliothèque.
 Lors d'un scan d'un code, on enregistre dans une table si le joueur a déjà scanné ce code ou non.
 Lors d'un scan, on vérifie si le joueur a déjà scanné ce code ou non, et on lui demande confirmation pour continuer (soit c'est une erreur, le joueur annule son action, soit c'est une volonté, pour récupérer des ingrédients par exemple).
+
+## Scan dépendant de la classe du joueur
+
+Afin d'améliorer l'expérience utilisateur, et éviter une certaine frustration lors du scan d'un code, je prends le parti pris, de rendre plus équitable le scan d'un code.
+Effectivement, lorsqu'un joueur scan un code, selon sa classe, le code atttribuera un objet qui sera plus ou moins lié à la classe du joueur.
+Pour une arme, le guerrier récupérera une épée, et pas un arc, ou une baguette.
+Le jeu se voulant casual, et ne possédant pas un système de drop à volonté, qui permettrait de faire un tri suffisant pour récupérer le bon équipement, il faut que les objets soient plus ciblés.
+
+Comme conséquence, un code barre pourra être associé à un objet différent selon la classe d'appartenance du joueur.
+Si un code barre a été scanné par un guerrier, il sera considéré comme vierge, par un rodeur par exemple.
 
 
 ## Récompenses de scan
